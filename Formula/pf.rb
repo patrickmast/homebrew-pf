@@ -1,7 +1,7 @@
 class Pf < Formula
   desc "Fast terminal folder picker with fuzzy search"
   homepage "https://github.com/patrickmast/pf"
-  url "https://github.com/patrickmast/pf.git", tag: "v1.0.0"
+  url "https://github.com/patrickmast/pf.git", tag: "v1.1.3"
   license "MIT"
 
   depends_on "go" => :build
